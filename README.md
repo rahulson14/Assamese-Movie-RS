@@ -41,12 +41,11 @@ pip install pandas numpy scikit-learn jupyter
 ### Running the Project
 1. Clone this repository to your local machine:
    ```bash
-   git clone https://github.com/your-username/assamese-movie-recommendation.git
-   cd assamese-movie-recommendation
+   git clone https://github.com/rahulson14/Assamese-Movie-RS.git
    ```
 2. Open the Jupyter Notebook:
    ```bash
-   jupyter notebook recommendation_system.ipynb
+   jupyter notebook filename.ipynb
    ```
 3. Run all the cells in the notebook.
 4. When prompted, enter your favorite Assamese movie (e.g., `Village Rockstars` or `Dr Bezbaruah`), and the system will output the top 30 recommendations!
@@ -54,7 +53,4 @@ pip install pandas numpy scikit-learn jupyter
 *(Note: Ensure the dataset path in `pd.read_csv()` points correctly to your `movies.csv` file!)*
 
 ## 🤝 Contributing
-Contributions, issues, and feature requests are welcome! Feel free to check the issues page if you want to contribute.
-
-## 📜 License
-This project is open-source and available under the [MIT License](LICENSE).
+Contributions, issues, and feature requests are welcome! Feel free to check it out.
